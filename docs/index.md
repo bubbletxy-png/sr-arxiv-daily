@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.06
+## Updated on 2026.12.07
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## SLAM
@@ -9426,7 +9426,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|**2026-12-03**|**Gaia Data Release 4. Content and Properties**| Gaia Collaboration et.al.|[2612.06191](http://arxiv.org/abs/2612.06191)|null|
+|**2026-12-03**|**Gaia Data Release 4. Content and Properties**|Gaia Collaboration et.al.|[2612.06191](http://arxiv.org/abs/2612.06191)|null|
 |**2026-12-03**|**Optimal Reduced-Dimension Sequential Fusion Filtering of $β$ -quaternion Signals under Fading Measurements, Mixed Attacks, and Correlated Noises**|Felicidad Gutiérrez-Trujillo et.al.|[2612.06094](http://arxiv.org/abs/2612.06094)|null|
 |**2026-12-03**|**Scaling Neural Network Verification with Distributed $αβ$ -CROWN**|Lei Huang et.al.|[2612.06067](http://arxiv.org/abs/2612.06067)|null|
 |**2026-12-03**|**Contact-angle obstructions and quantitative stability for determinant-trace equations**|Keke Wang et.al.|[2612.05776](http://arxiv.org/abs/2612.05776)|null|
