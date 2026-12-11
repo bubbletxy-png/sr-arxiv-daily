@@ -1,4 +1,4 @@
-## Updated on 2026.12.07
+## Updated on 2026.12.11
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -1440,7 +1440,7 @@
 |**2021-10-03**|**Quadrotor Control on $SU(2)\times R^3$ with SLAM Integration**|Marcus Greiff et.al.|[2110.01099](http://arxiv.org/abs/2110.01099)|null|
 |**2021-10-02**|**Online Incremental Non-Gaussian Inference for SLAM Using Normalizing Flows**|Qiangqiang Huang et.al.|[2110.00876](http://arxiv.org/abs/2110.00876)|**[link](https://github.com/marineroboticsgroup/nf-isam)**|
 
-<p align=right>(<a href=#updated-on-20261207>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## SFM
 
@@ -2491,7 +2491,7 @@
 |**2021-08-29**|**Solving Viewing Graph Optimization for Simultaneous Position and Rotation Registration**|Seyed-Mahdi Nasiri et.al.|[2108.12876](http://arxiv.org/abs/2108.12876)|null|
 |**2021-08-23**|**Burst Imaging for Light-Constrained Structure-From-Motion**|Ahalya Ravendran et.al.|[2108.09895](http://arxiv.org/abs/2108.09895)|null|
 
-<p align=right>(<a href=#updated-on-20261207>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## Visual Localization
 
@@ -5509,7 +5509,7 @@
 |**2021-09-09**|**CrowdDriven: A New Challenging Dataset for Outdoor Visual Localization**|Ara Jafarzadeh et.al.|[2109.04527](http://arxiv.org/abs/2109.04527)|null|
 |**2021-09-09**|**Keeping an Eye on Things: Deep Learned Features for Long-Term Visual Localization**|Mona Gridseth et.al.|[2109.04041](http://arxiv.org/abs/2109.04041)|**[link](https://github.com/utiasasrl/deep_learned_visual_features)**|
 
-<p align=right>(<a href=#updated-on-20261207>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## Keypoint Detection
 
@@ -6072,7 +6072,7 @@
 |**2021-08-31**|**A Novel Dataset for Keypoint Detection of quadruped Animals from Images**|Prianka Banik et.al.|[2108.13958](http://arxiv.org/abs/2108.13958)|**[link](https://github.com/prinik/awa-pose)**|
 |**2021-08-27**|**A Matching Algorithm based on Image Attribute Transfer and Local Features for Underwater Acoustic and Optical Images**|Xiaoteng Zhou et.al.|[2108.12151](http://arxiv.org/abs/2108.12151)|null|
 
-<p align=right>(<a href=#updated-on-20261207>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## Image Matching
 
@@ -7465,7 +7465,7 @@
 |**2021-08-27**|**Matching Underwater Sonar Images by the Learned Descriptor Based on Style Transfer Method**|Xiaoteng Zhou et.al.|[2108.12072](http://arxiv.org/abs/2108.12072)|null|
 |**2021-08-26**|**Efficient Joint Object Matching via Linear Programming**|Antonio De Rosa et.al.|[2108.11911](http://arxiv.org/abs/2108.11911)|null|
 
-<p align=right>(<a href=#updated-on-20261207>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## NeRF
 
@@ -9368,12 +9368,22 @@
 |**2022-07-29**|**Neural Density-Distance Fields**|Itsuki Ueda et.al.|[2207.14455](http://arxiv.org/abs/2207.14455)|**[link](https://github.com/ueda0319/neddf)**|
 |**2022-07-27**|**Is Attention All NeRF Needs?**|Mukund Varma T et.al.|[2207.13298](http://arxiv.org/abs/2207.13298)|null|
 
-<p align=right>(<a href=#updated-on-20261207>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## Image Generation
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-10**|**MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search**|Kartik Narayan et.al.|[2612.17347](http://arxiv.org/abs/2612.17347)|null|
+|**2026-12-10**|**Code as Pixels: Language Model Programs for Better Image Diffusion**|Hongyang Du et.al.|[2612.17346](http://arxiv.org/abs/2612.17346)|null|
+|**2026-12-10**|**VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing**|Li-Zhong Szu-Tu et.al.|[2612.17345](http://arxiv.org/abs/2612.17345)|null|
+|**2026-12-10**|**MAGE: Metric Agentic Geometry Estimation using Accidental Rulers**|Guangzhao He et.al.|[2612.17342](http://arxiv.org/abs/2612.17342)|null|
+|**2026-12-10**|**Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval**|Honggyu An et.al.|[2612.17335](http://arxiv.org/abs/2612.17335)|null|
+|**2026-12-10**|**Know Where Photos Don't: A Place-Knowledge Prior for Image Geolocation**|Dinura Dissanayake et.al.|[2612.17307](http://arxiv.org/abs/2612.17307)|null|
+|**2026-12-10**|**Testing Milky Way Satellite Candidates Identified in Legacy Surveys Imaging with Gaia DR4 Proper Motions**|Risa H. Wechsler et.al.|[2612.17300](http://arxiv.org/abs/2612.17300)|null|
+|**2026-12-10**|**Groups with Property (T) and the Zimmer program**|Homin Lee et.al.|[2612.17293](http://arxiv.org/abs/2612.17293)|null|
+|**2026-12-10**|**In Silico Analysis of Visual Property Representations Across Cortical Regions and Representational Metrics**|Navve Wasserman et.al.|[2612.17289](http://arxiv.org/abs/2612.17289)|null|
+|**2026-12-10**|**Do Generators Think in Pixels? Locating Reasoning in Image and Video Generators**|Qianqi Yan et.al.|[2612.17285](http://arxiv.org/abs/2612.17285)|null|
 |**2026-12-03**|**Agentic Geometric Perception**|Seokju Cho et.al.|[2612.06322](http://arxiv.org/abs/2612.06322)|null|
 |**2026-12-03**|**LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration**|Mian-Heng Shan et.al.|[2612.06318](http://arxiv.org/abs/2612.06318)|null|
 |**2026-12-03**|**ControlEarth: Controllable Ultra-High-Resolution Image Generation for Earth Observation**|Ziqi Ye et.al.|[2612.06315](http://arxiv.org/abs/2612.06315)|null|
@@ -9445,12 +9455,22 @@
 |**2026-10-09**|**When VLMs Destroy What They Know: Spatial Representations Fall Below Lexical Priors**|Shubh Garg et.al.|[2610.13910](http://arxiv.org/abs/2610.13910)|null|
 |**2026-10-09**|**Tracking the Invisible: Self-Supervised Wheel Track Detection with Thermal-RGB Fusion**|Yiming Yang et.al.|[2610.13872](http://arxiv.org/abs/2610.13872)|null|
 
-<p align=right>(<a href=#updated-on-20261207>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## RAW and Linear-Domain Imaging
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-10**|**Learning Instance-Specific Timestep Schedules for Few-Step Diffusion Inverse Problems**|Yujia Wu et.al.|[2612.16859](http://arxiv.org/abs/2612.16859)|null|
+|**2026-12-10**|**VIGIL: Variance-Informed Latent Guidance for Private Time Series Generation**|Antreas Ioannou et.al.|[2612.16803](http://arxiv.org/abs/2612.16803)|null|
+|**2026-12-10**|**Optimal Error Estimates for a Robin--Robin Partitioned Method with an Auxiliary Interface Variable in Fluid--Structure Interaction**|Wenlong He et.al.|[2612.16745](http://arxiv.org/abs/2612.16745)|null|
+|**2026-12-10**|**Counterexamples to Rognes' connectivity conjecture**|Benjamin Brück et.al.|[2612.16744](http://arxiv.org/abs/2612.16744)|null|
+|**2026-12-10**|**Vulpes: a Flexible and Parallel Library for High-Order Discontinuous Polytopal Element Simulations**|Paola F. Antonietti et.al.|[2612.16680](http://arxiv.org/abs/2612.16680)|null|
+|**2026-12-10**|**Label-Efficient Few-Shot Adaptation of Foundation Models**|Anastasiia Rozhyna et.al.|[2612.16493](http://arxiv.org/abs/2612.16493)|null|
+|**2026-12-10**|**Waveform relaxation for parabolic integro-differential equations of Volterra type**|Hermann Brunner et.al.|[2612.16411](http://arxiv.org/abs/2612.16411)|null|
+|**2026-12-10**|**ADAPT: Aggregate, Defer, and Align for Reliable Phenotype Screening under Treatment and Experiment Shift**|Junsu Lim et.al.|[2612.16337](http://arxiv.org/abs/2612.16337)|null|
+|**2026-12-10**|**VISTA: Variance-Stabilized Test-Time Adaptation for Real-World Raw Image Denoising**|Mila Xu et.al.|[2612.16073](http://arxiv.org/abs/2612.16073)|null|
+|**2026-12-10**|**Looking Outside the Box: Leveraging Context for Generative Super-Resolution**|Asvin Kumar Venkataramanan et.al.|[2612.15991](http://arxiv.org/abs/2612.15991)|null|
 |**2026-12-03**|**Gaia Data Release 4. Content and Properties**|Gaia Collaboration et.al.|[2612.06191](http://arxiv.org/abs/2612.06191)|null|
 |**2026-12-03**|**Optimal Reduced-Dimension Sequential Fusion Filtering of $β$ -quaternion Signals under Fading Measurements, Mixed Attacks, and Correlated Noises**|Felicidad Gutiérrez-Trujillo et.al.|[2612.06094](http://arxiv.org/abs/2612.06094)|null|
 |**2026-12-03**|**Scaling Neural Network Verification with Distributed $αβ$ -CROWN**|Lei Huang et.al.|[2612.06067](http://arxiv.org/abs/2612.06067)|null|
@@ -9522,12 +9542,22 @@
 |**2026-10-09**|**Human2Dex: Dexterous Robot Learning from Wrist-Centric Human Demonstrations**|Jiachen Zhang et.al.|[2610.13119](http://arxiv.org/abs/2610.13119)|null|
 |**2026-10-09**|**Quantum-Circuit Residuals for Receptor Functional Potency Prediction: Predictive Gains and Quadratic Structure**|Chenyan Jia et.al.|[2610.13037](http://arxiv.org/abs/2610.13037)|null|
 
-<p align=right>(<a href=#updated-on-20261207>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## Image Super-Resolution and Restoration
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-10**|**Algebraic Velocity Fields: Structured Neural Parameterizations for Flow Matching**|Adhiraj Banerjee et.al.|[2612.17207](http://arxiv.org/abs/2612.17207)|null|
+|**2026-12-10**|**Adaptive Spherical Framelet-TV Regularization on Nested Spherical Designs**|Sebastian Neumayer et.al.|[2612.17168](http://arxiv.org/abs/2612.17168)|null|
+|**2026-12-10**|**Learning Instance-Specific Timestep Schedules for Few-Step Diffusion Inverse Problems**|Yujia Wu et.al.|[2612.16859](http://arxiv.org/abs/2612.16859)|null|
+|**2026-12-10**|**EU-Fusion: Conflict-Aware Evidential Fusion with Pixel-Wise Uncertainty for Clinical-Prompt-Guided Fundus Image Enhancement**|Qingshan Hou et.al.|[2612.16763](http://arxiv.org/abs/2612.16763)|null|
+|**2026-12-10**|**GoLoIR: A Global-to-Local Image Restoration Agent with Closed-Loop Mixture-of-Skills Evolution**|Qiyuan Guan et.al.|[2612.16716](http://arxiv.org/abs/2612.16716)|null|
+|**2026-12-10**|**WorldWithin: Native 3D Scene Generation in World Space with Video Diffusion Priors**|Zeyi Zheng et.al.|[2612.16406](http://arxiv.org/abs/2612.16406)|null|
+|**2026-12-10**|**Shared Vision, Simple Decoding: A Strong Brain-to-Image Baseline**|Yimeng Zhang et.al.|[2612.16287](http://arxiv.org/abs/2612.16287)|null|
+|**2026-12-10**|**Film2World: Reconstructing Worlds from Edited Films through Semantic and Geometric Reasoning**|Yijiang Liu et.al.|[2612.16144](http://arxiv.org/abs/2612.16144)|null|
+|**2026-12-10**|**VISTA: Variance-Stabilized Test-Time Adaptation for Real-World Raw Image Denoising**|Mila Xu et.al.|[2612.16073](http://arxiv.org/abs/2612.16073)|null|
+|**2026-12-10**|**Looking Outside the Box: Leveraging Context for Generative Super-Resolution**|Asvin Kumar Venkataramanan et.al.|[2612.15991](http://arxiv.org/abs/2612.15991)|null|
 |**2026-12-03**|**Preference-guided Pareto enhancement for complementary low-light object detection**|Augustina C. Amakor et.al.|[2612.06155](http://arxiv.org/abs/2612.06155)|null|
 |**2026-12-03**|**Nonconvex Singular-Value Shrinkage for Low-Rank Image Denoising: Global Linear Convergence and Oracle Error Bounds**|Wenbin Wang et.al.|[2612.06100](http://arxiv.org/abs/2612.06100)|null|
 |**2026-12-03**|**PLSS-UDA: Pseudo-Label Self-Selection for Unsupervised Domain Adaptive Image Deblurring**|Jie Zhang et.al.|[2612.05207](http://arxiv.org/abs/2612.05207)|null|
@@ -9599,7 +9629,7 @@
 |**2026-10-08**|**ContiLNN: Mitigating Slice Sampling Discontinuity with Liquid Neural Networks for Medical Image Restoration**|Jialei He et.al.|[2610.12337](http://arxiv.org/abs/2610.12337)|null|
 |**2026-10-08**|**Deep preferential evolution guided by pairwise comparisons enables motion correction in photoacoustic tomography**|Karteekeya Sastry et.al.|[2610.12273](http://arxiv.org/abs/2610.12273)|null|
 
-<p align=right>(<a href=#updated-on-20261207>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/Vincentqyw/cv-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/Vincentqyw/cv-arxiv-daily/graphs/contributors
