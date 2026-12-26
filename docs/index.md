@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.21
+## Updated on 2026.12.26
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## SLAM
@@ -9351,6 +9351,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-24**|**Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions**|Shengqiong Wu et.al.|[2612.41457](http://arxiv.org/abs/2612.41457)|null|
+|**2026-12-24**|**WorldShop: Training-Free Scene Editing for Interactive World Models**|Kiymet Akdemir et.al.|[2612.41455](http://arxiv.org/abs/2612.41455)|null|
+|**2026-12-24**|**RGBX-SR: RGB-Guided Intrinsic Super-Resolution**|George Z. Wei et.al.|[2612.41449](http://arxiv.org/abs/2612.41449)|null|
+|**2026-12-24**|**Motion World Models for Robot Control**|Xiang Li et.al.|[2612.41448](http://arxiv.org/abs/2612.41448)|null|
+|**2026-12-24**|**ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies**|Sooyoung Kim et.al.|[2612.41434](http://arxiv.org/abs/2612.41434)|null|
+|**2026-12-24**|**VideoGEAR: Do Video Generation and Editing Models Obey the Algebra of Their Instructions?**|Tafheem Ul Islam Malik et.al.|[2612.41416](http://arxiv.org/abs/2612.41416)|null|
+|**2026-12-24**|**GeoPlan: Geometric Foundation Model as a Planner**|Zanming Huang et.al.|[2612.41410](http://arxiv.org/abs/2612.41410)|null|
+|**2026-12-24**|**Disease Foundation**|Pedro R. A. S. Bassi et.al.|[2612.41372](http://arxiv.org/abs/2612.41372)|null|
+|**2026-12-24**|**Nonuniqueness of Simply Connected Quadrature Domains**|Kirill Lazebnik et.al.|[2612.41371](http://arxiv.org/abs/2612.41371)|null|
+|**2026-12-24**|**A bound tertiary to a dormant black hole. Relative astrometry from epoch images of Gaia BH42**|S. Shahaf et.al.|[2612.41350](http://arxiv.org/abs/2612.41350)|null|
 |**2026-12-15**|**A new era in strong gravitational lensing -- The first cluster lens model from Roman imaging and spectroscopy**|Lukas J. Furtak et.al.|[2612.25143](http://arxiv.org/abs/2612.25143)|null|
 |**2026-12-15**|**SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards**|Viet Nguyen et.al.|[2612.25141](http://arxiv.org/abs/2612.25141)|null|
 |**2026-12-15**|**BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget**|Walter Simoncini et.al.|[2612.25139](http://arxiv.org/abs/2612.25139)|null|
@@ -9446,6 +9456,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-24**|**Parseval-Rayleigh theory and Lefschetz properties of F-pure rings**|Karim Alexander Adiprasito et.al.|[2612.41352](http://arxiv.org/abs/2612.41352)|null|
+|**2026-12-24**|**Physics-Guided Parameter-Efficient Visible-to-Infrared Image Translation with Dual Inference Calibration**|Jingqi Hou et.al.|[2612.41124](http://arxiv.org/abs/2612.41124)|null|
+|**2026-12-24**|**Triangular-lattice Toom's rule and the phase transition where it loses bistability**|Chinmay Panchariya et.al.|[2612.41110](http://arxiv.org/abs/2612.41110)|null|
+|**2026-12-24**|**Geometry-First Pretraining: Distilling Environment-Invariant Skeleton Structure into Lightweight Convolutional WiFi CSI Encoders for Cross-Environment Activity Recognition**|Lei Wang et.al.|[2612.41064](http://arxiv.org/abs/2612.41064)|null|
+|**2026-12-24**|**Strong space-time maximum-norm convergence of finite element approximations to the stochastic Allen-Cahn equation driven by space-time white noise**|Haozheng Li et.al.|[2612.40973](http://arxiv.org/abs/2612.40973)|null|
+|**2026-12-24**|**Accelerated Modeling of Elastic Lattice Structures using Discontinuous Galerkin Domain Decomposition Reduced Order Models**|Axel Larsson et.al.|[2612.40828](http://arxiv.org/abs/2612.40828)|null|
+|**2026-12-24**|**Polarized Prior Guided Diffusion Model for Underwater Image Restoration**|Jiqing Zhang et.al.|[2612.40681](http://arxiv.org/abs/2612.40681)|null|
+|**2026-12-24**|**Image Multiplication Modules over Commutative Rings**|Violeta Leoreanu-Fotea et.al.|[2612.40528](http://arxiv.org/abs/2612.40528)|null|
+|**2026-12-24**|**A Continuous-Field 2D Geometric Framework for Adiabatic Interlayer Waveguide Couplers**|Xinyu Tan et.al.|[2612.40353](http://arxiv.org/abs/2612.40353)|null|
+|**2026-12-24**|**Should You Train Your Surgical VFM? An Empirical Study of Freezing, Finetuning, and In-Domain Pretraining**|John J. Han et.al.|[2612.40294](http://arxiv.org/abs/2612.40294)|null|
 |**2026-12-15**|**World Model Planning for Autonomous Mobile Energy Storage in Distribution Network Restoration**|Taoyuan Yu et.al.|[2612.25117](http://arxiv.org/abs/2612.25117)|null|
 |**2026-12-15**|**Certified Local Refinement of Neural Abstractions**|El Houssine Bakhori et.al.|[2612.25113](http://arxiv.org/abs/2612.25113)|null|
 |**2026-12-15**|**Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video**|Pingxin Ku et.al.|[2612.24835](http://arxiv.org/abs/2612.24835)|null|
@@ -9541,6 +9561,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-24**|**RGBX-SR: RGB-Guided Intrinsic Super-Resolution**|George Z. Wei et.al.|[2612.41449](http://arxiv.org/abs/2612.41449)|null|
+|**2026-12-24**|**ARTIST: Acceleration-Regularized Trajectories for Joint Motion Deblurring and One-Step Generative Space-Time Video Super-Resolution**|Alessio Spagnoletti et.al.|[2612.41152](http://arxiv.org/abs/2612.41152)|null|
+|**2026-12-24**|**Variable Bregman proximal gradient algorithms and applications**|Mahesh Chandra Mukkamala et.al.|[2612.40860](http://arxiv.org/abs/2612.40860)|null|
+|**2026-12-24**|**Physical-Semantic Guided Underwater Image Enhancement via Label-Free Transmission Estimation**|Ying Zhang et.al.|[2612.40838](http://arxiv.org/abs/2612.40838)|null|
+|**2026-12-24**|**Polarized Prior Guided Diffusion Model for Underwater Image Restoration**|Jiqing Zhang et.al.|[2612.40681](http://arxiv.org/abs/2612.40681)|null|
+|**2026-12-24**|**DeCache: Decoupled and Damped Memory Purification for Robust Streaming Video Enhancement**|Rongpeng Zhu et.al.|[2612.40488](http://arxiv.org/abs/2612.40488)|null|
+|**2026-12-24**|**Diffusion Waltz: MCMC Posterior Sampling with Diffusion Priors in Three Steps**|So Takao et.al.|[2612.40150](http://arxiv.org/abs/2612.40150)|null|
+|**2026-12-23**|**Greedy Learning to Optimize for PET Reconstruction**|Patrick Fahy et.al.|[2612.40072](http://arxiv.org/abs/2612.40072)|null|
+|**2026-12-23**|**Neural Fiber Operators: Learning on Antipodally Symmetric Spherical Fiber Functions**|Hao Tang et.al.|[2612.39812](http://arxiv.org/abs/2612.39812)|null|
+|**2026-12-23**|**Super-resolution estimation of energy differences within and between Hamiltonians**|Dáire Scully et.al.|[2612.39794](http://arxiv.org/abs/2612.39794)|null|
 |**2026-12-15**|**MOSS: Generative Super-Resolved Semantic Segmentation from Satellite Image Time Series**|Gatien Chenu et.al.|[2612.24898](http://arxiv.org/abs/2612.24898)|null|
 |**2026-12-15**|**JODY: Joint Dynamic Actor Graph and Scene Reconstruction**|Filippo Ghilotti et.al.|[2612.24861](http://arxiv.org/abs/2612.24861)|null|
 |**2026-12-15**|**GaMEnhancer: Efficient Diffusion-Based Continuous Space-Time Video Super-Resolution with Content-Adaptive Gaussian Modeling**|Shuoyan Wei et.al.|[2612.24557](http://arxiv.org/abs/2612.24557)|null|
