@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.28
+## Updated on 2026.12.31
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## SLAM
@@ -9351,6 +9351,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-30**|**ECHO-TRUST: Cross-Fitted Intervention-Aware Evidence Routing for Robust Breast Ultrasound Recognition**|Junhao Shen et.al.|[2612.48923](http://arxiv.org/abs/2612.48923)|null|
+|**2026-12-30**|**Harish-Chandra theorem for two-parameter quantum groups: II. Centers in all ranks and a non-isomorphism theorem**|Hengyi Wang et.al.|[2612.48912](http://arxiv.org/abs/2612.48912)|null|
+|**2026-12-30**|**City-Mesh3R-v2: Efficient and High-Quality City-Scale 3D Mesh Reconstruction**|Sourav Ghosh et.al.|[2612.48892](http://arxiv.org/abs/2612.48892)|null|
+|**2026-12-30**|**Cross-Statistic Conditional Feature Transport and Uncertainty-Marginalized Fusion for Incomplete Retinal OCT**|Zeyu Xu et.al.|[2612.48884](http://arxiv.org/abs/2612.48884)|null|
+|**2026-12-30**|**Langlands base change for Hilbert modular forms over five real quadratic fields**|Luis Dieulefait et.al.|[2612.48876](http://arxiv.org/abs/2612.48876)|null|
+|**2026-12-30**|**ArtEmotion-28: A 28-Language Benchmark for Culture-Dependent Emotion in Vision and Language**|Ibrahim Said Ahmad et.al.|[2612.48866](http://arxiv.org/abs/2612.48866)|null|
+|**2026-12-30**|**Module categories for vertex superalgebras with a large centre and generic semisimplicity**|Thomas Creutzig et.al.|[2612.48863](http://arxiv.org/abs/2612.48863)|null|
+|**2026-12-30**|**Robust Phase Retrieval with Heavy-Tailed Noise**|Zewei Li et.al.|[2612.48858](http://arxiv.org/abs/2612.48858)|null|
+|**2026-12-30**|**FidOpt: A frictionless research exchange for biomedical imaging**|Valentin Boussot et.al.|[2612.48856](http://arxiv.org/abs/2612.48856)|null|
+|**2026-12-30**|**What Improves a Native Vector Illustration Generator? An Empirical Study of a Set-Flow Model Developed under 43 Blind Pairwise Tests**|Bo-Kai Liao et.al.|[2612.48847](http://arxiv.org/abs/2612.48847)|null|
 |**2026-12-24**|**Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions**|Shengqiong Wu et.al.|[2612.41457](http://arxiv.org/abs/2612.41457)|null|
 |**2026-12-24**|**WorldShop: Training-Free Scene Editing for Interactive World Models**|Kiymet Akdemir et.al.|[2612.41455](http://arxiv.org/abs/2612.41455)|null|
 |**2026-12-24**|**RGBX-SR: RGB-Guided Intrinsic Super-Resolution**|George Z. Wei et.al.|[2612.41449](http://arxiv.org/abs/2612.41449)|null|
@@ -9456,6 +9466,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-30**|**Devaney Chaos in One-Dimensional Linear Transport Equations with Variable Coefficients and Spatial Domains**|Hongbo Zeng et.al.|[2612.48840](http://arxiv.org/abs/2612.48840)|null|
+|**2026-12-30**|**A unified theory of modal analysis in fluid flows**|Benedikt Barthel Sorensen et.al.|[2612.48785](http://arxiv.org/abs/2612.48785)|null|
+|**2026-12-30**|**A local version of Lindqvist's conjecture**|Marco Squassina et.al.|[2612.48758](http://arxiv.org/abs/2612.48758)|null|
+|**2026-12-30**|**Optimal fillings and the $Γ$ -limit of light structures**|Adolfo Arroyo-Rabasa et.al.|[2612.48733](http://arxiv.org/abs/2612.48733)|null|
+|**2026-12-30**|**Axisymmetric stability of static helical magnetic fields and nonlinear growth from a localized twist**|Wenpei Wu et.al.|[2612.48588](http://arxiv.org/abs/2612.48588)|null|
+|**2026-12-30**|**Impact of an Initial Field Bias on Global-String Formation and the Prospective Axion Vacuum Distribution**|Atakan Tunçel et.al.|[2612.48544](http://arxiv.org/abs/2612.48544)|null|
+|**2026-12-30**|**Milnor fibres of Siegel flows: complex vanishing spines and LVM compactifications**|José Seade et.al.|[2612.48533](http://arxiv.org/abs/2612.48533)|null|
+|**2026-12-30**|**Rational maps with generalized Sierpiński gasket Julia sets: the general case**|Stefan Siegmund et.al.|[2612.48101](http://arxiv.org/abs/2612.48101)|null|
+|**2026-12-30**|**On the regularized nonlinear Shrödinger equation outside several convex obstacles**|L. Aloui et.al.|[2612.47954](http://arxiv.org/abs/2612.47954)|null|
+|**2026-12-30**|**Quantifying numerical uncertainty in lattice thermal conductivity predictions**|Xinglei Zhao et.al.|[2612.47824](http://arxiv.org/abs/2612.47824)|null|
 |**2026-12-24**|**Parseval-Rayleigh theory and Lefschetz properties of F-pure rings**|Karim Alexander Adiprasito et.al.|[2612.41352](http://arxiv.org/abs/2612.41352)|null|
 |**2026-12-24**|**Physics-Guided Parameter-Efficient Visible-to-Infrared Image Translation with Dual Inference Calibration**|Jingqi Hou et.al.|[2612.41124](http://arxiv.org/abs/2612.41124)|null|
 |**2026-12-24**|**Triangular-lattice Toom's rule and the phase transition where it loses bistability**|Chinmay Panchariya et.al.|[2612.41110](http://arxiv.org/abs/2612.41110)|null|
@@ -9561,6 +9581,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-30**|**Robust Phase Retrieval with Heavy-Tailed Noise**|Zewei Li et.al.|[2612.48858](http://arxiv.org/abs/2612.48858)|null|
+|**2026-12-30**|**A Computational Free Lunch: Profiling Linear Nuisance Terms in Transit Fits**|David Kipping et.al.|[2612.48796](http://arxiv.org/abs/2612.48796)|null|
+|**2026-12-30**|**Self-Supervised Variational Diffusion with Temporal Tucker Modeling for Hyperspectral Image Restoration**|Li Pang et.al.|[2612.48503](http://arxiv.org/abs/2612.48503)|null|
+|**2026-12-30**|**BeamLearner: Learnable apodization and super-resolution for delay-and-sum beamforming**|Christopher Hahne et.al.|[2612.48023](http://arxiv.org/abs/2612.48023)|null|
+|**2026-12-29**|**Queue-number is not bounded by stack-number or by a polynomial in treewidth**|Marcos Martín Salvador et.al.|[2612.47359](http://arxiv.org/abs/2612.47359)|null|
+|**2026-12-29**|**Frame-of-Reference Collapse: FoR-Aware Text-to-Image Generation via Frame-Decoupled Contrastive Caption Optimization**|Juncheng Zhou et.al.|[2612.47005](http://arxiv.org/abs/2612.47005)|null|
+|**2026-12-29**|**Intelligent Visual Information Processing by Diffractive Wavelet Transforms**|Yichuan Wang et.al.|[2612.46800](http://arxiv.org/abs/2612.46800)|null|
+|**2026-12-29**|**Eigenphase geometry and the query cost of block-encoded matrix functions**|Xabier Gutiérrez et.al.|[2612.46795](http://arxiv.org/abs/2612.46795)|null|
+|**2026-12-29**|**DCR-360: Geometry-Aware and Transferable Correction for Compressed Omnidirectional Super-Resolution**|Jintong Hu et.al.|[2612.46459](http://arxiv.org/abs/2612.46459)|null|
+|**2026-12-29**|**Singularity-Free Spectral Straightening for One-Step Super-Resolution**|Hanyu Xie et.al.|[2612.46153](http://arxiv.org/abs/2612.46153)|null|
 |**2026-12-24**|**RGBX-SR: RGB-Guided Intrinsic Super-Resolution**|George Z. Wei et.al.|[2612.41449](http://arxiv.org/abs/2612.41449)|null|
 |**2026-12-24**|**ARTIST: Acceleration-Regularized Trajectories for Joint Motion Deblurring and One-Step Generative Space-Time Video Super-Resolution**|Alessio Spagnoletti et.al.|[2612.41152](http://arxiv.org/abs/2612.41152)|null|
 |**2026-12-24**|**Variable Bregman proximal gradient algorithms and applications**|Mahesh Chandra Mukkamala et.al.|[2612.40860](http://arxiv.org/abs/2612.40860)|null|
